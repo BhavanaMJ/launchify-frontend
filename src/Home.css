@@ -1,0 +1,193 @@
+.home-guide-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.home-content-wrapper {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  width: 100%;
+  z-index: 10;
+}
+
+.profile-sidebar {
+  flex: 0 0 300px;
+  padding: 40px 30px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.profile-header {
+  margin-bottom: 40px;
+}
+
+.profile-avatar-large {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.profile-header h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.8rem;
+}
+
+.font-bold { font-weight: 700; font-size: 1.1rem; }
+
+.profile-stats {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  text-align: left;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.stat-item h4 {
+  margin: 0 0 5px 0;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.stat-item p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.home-guide-container {
+  flex: 1;
+  padding: 50px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+.guide-header {
+  text-align: center;
+}
+
+.guide-header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.guide-header p {
+  font-size: 1.3rem;
+  opacity: 0.8;
+  margin: 0;
+}
+
+.guide-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.guide-section {
+  flex: 1;
+  min-width: 280px;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.guide-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.guide-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.guide-list li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.guide-list .list-icon {
+  font-size: 1.5rem;
+  color: var(--accent-color);
+}
+
+.guide-steps {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.guide-steps li {
+  padding-left: 10px;
+  line-height: 1.5;
+}
+
+.guide-steps li::marker {
+  color: var(--secondary-color);
+  font-weight: 800;
+  font-size: 1.3rem;
+}
+
+.guide-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.launch-btn {
+  width: auto;
+  min-width: 250px;
+}
+
+@media (max-width: 900px) {
+  .home-content-wrapper {
+    flex-direction: column;
+  }
+  .profile-sidebar {
+    flex: none;
+    width: 100%;
+  }
+}
